@@ -15565,5 +15565,422 @@
     "id": 480688,
     "name": "Julekaffe, Ethiopia Filter &#8211; Mjøsen Kaffe",
     "n": 2
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "pris",
+    "id": 186102,
+    "name": "Aeropress Go",
+    "from": 399,
+    "to": 469,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 399,
+    "toRegular": 469
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "pris",
+    "id": 254225,
+    "name": "Hario Heatproof Coffee Decanter",
+    "from": 199,
+    "to": 298,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 298,
+    "toRegular": 298
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "ny",
+    "id": 330922,
+    "name": "1Zpresso X-Ultra Manual Coffee Grinder",
+    "to": 2195
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "utsolgt",
+    "id": 392974,
+    "name": "Fjåk Caramelised white Norwegian gingerbread"
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "pris",
+    "id": 447797,
+    "name": "La Marzocco Linea Micra",
+    "from": 41875,
+    "to": 44375,
+    "fromMax": 44375,
+    "toMax": null,
+    "fromRegular": 41875,
+    "toRegular": 44375
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "ny",
+    "id": 482045,
+    "name": "Morning Dream Handsfree Riser",
+    "to": 219
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "ny",
+    "id": 482046,
+    "name": "Morning Dream Milk Jug 450ml",
+    "to": 519
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "ny",
+    "id": 482103,
+    "name": "Hario SHIZUKA Electric Coffee Grinder",
+    "to": 4998
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "ny",
+    "id": 482104,
+    "name": "Hario V60 Switch &amp; Match Ceramic Dripper 02",
+    "to": 498
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "ny",
+    "id": 482105,
+    "name": "Hario V60 Japan Collection Dripper 02",
+    "to": 199
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 19547,
+    "name": "Scandinavian Specialty Coffee Advent Calendar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 83763,
+    "name": "Chemex Bonded Filters FS-100, Pre-Folded Squares (6 to 10 Cup)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 186102,
+    "name": "Aeropress Go",
+    "n": 2
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "paafyll",
+    "id": 195636,
+    "name": "Hario V60 Power Kettle Buono",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 195878,
+    "name": "Origami Dripper Holder &#8211; Wood",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 201136,
+    "name": "Kalita Wave Filter Papers size 185 &#8211; bag of 100 filters",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 203510,
+    "name": "1Zpresso J Manual Coffee Grinder / manuell kaffekvern",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 221665,
+    "name": "Comandante Brush #4",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "paafyll",
+    "id": 230365,
+    "name": "Simply HARIO V60 Glass Brewing Kit",
+    "n": 6
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "paafyll",
+    "id": 230372,
+    "name": "Hario V60 Ceramic Dripper 02 Set &#8211; White",
+    "n": 3
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "paafyll",
+    "id": 237064,
+    "name": "Hario V60 Metal Dripper",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 241980,
+    "name": "Hario V60 Drip Decanter",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "paafyll",
+    "id": 247880,
+    "name": "Hario Drip Tray",
+    "n": 3
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 270912,
+    "name": "Cafelat Silicone Group Gasket &#8211; La Marzocco",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 282509,
+    "name": "Fjåk Sjokolade &#8211; Nordic tasting gift box",
+    "n": 4
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 334639,
+    "name": "Normcore Espresso Corner Tamping Station V3",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 334652,
+    "name": "Normcore WDT Distribution Tool V3 with Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 339011,
+    "name": "Fjåk White Lingonberry Craft Chocolate Bar",
+    "n": 3
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 339014,
+    "name": "Fjåk 70 % Dark Espresso Craft Chocolate Bar",
+    "n": 3
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 340788,
+    "name": "Subminimal Flick WDT Tool",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 342357,
+    "name": "Zotter Labooko Chocolate Advent Calendar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 343777,
+    "name": "Cafelat Small Flat Silicone Rubber Mat",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 346577,
+    "name": "Coffee Roasters Companion",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 352682,
+    "name": "Cafec Premium Coffee Filter for Aeropress",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 357316,
+    "name": "1Zpresso J-Ultra Manual Coffee Grinder",
+    "n": 3
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 388352,
+    "name": "Profitec American Walnut Cleaning Brush",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 392974,
+    "name": "Fjåk Caramelised white Norwegian gingerbread",
+    "n": 6
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 394938,
+    "name": "Normcore Espresso Tamping Mat with Corner Edge",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 410375,
+    "name": "Barista Hustle Milk Steaming Pitcher 2.0 &#8211; 600ml",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 419988,
+    "name": "OPTION-O Power Adapter for LAGOM mini 2",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 436501,
+    "name": "Fellow Aiden Batch Brew Basket &#8211; Replacement Part",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 438407,
+    "name": "Comandante Travel Bag XL Forest",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 457169,
+    "name": "Cafiza2 Espresso Machine Cleaning Powder 900g",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 457401,
+    "name": "Fjåk 72% Single Origin Dark Nicaragua Drinking Chocolate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 474312,
+    "name": "Alaka Korchema, Ethiopia Filter &#8211; Quo Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 477110,
+    "name": "Yellow Gesha, Peru Filter &#8211; Piritu Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 477507,
+    "name": "Nandi Hills, Kenya Espresso &#8211; Guido Coffee",
+    "n": 3
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 478776,
+    "name": "Leonardo&#8217;s Catucaí, Brazil &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 478777,
+    "name": "Happy Holidays, Colombia Filter &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 478779,
+    "name": "Odo Shakiso, Ethiopia Espresso &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 480687,
+    "name": "Julekaffe, Guatemala Filter &#8211; Mjøsen Kaffe",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 480688,
+    "name": "Julekaffe, Ethiopia Filter &#8211; Mjøsen Kaffe",
+    "n": 2
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 481910,
+    "name": "Alo DIGS Project Submerged 72h Natural, Ethiopia Espresso &#8211; Tanat Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 481911,
+    "name": "Alo Bore, Ethiopia Omni &#8211; Tanat Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "solgt",
+    "id": 481912,
+    "name": "Finca Capri, Colombia Omni &#8211; Tanat Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "fjernet",
+    "id": 286758,
+    "name": "Kaldi POP Coffee Roaster",
+    "from": 3747,
+    "url": "https://www.kaffebox.no/product/kaldi-pop-coffee-roaster/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2022/10/kaldi-pop-roaster-front-scaled-247x296.jpg"
+  },
+  {
+    "at": "2026-12-04T06:53:45",
+    "kind": "fjernet",
+    "id": 478778,
+    "name": "Githiga AA, Kenya Filter &#8211; Quo Coffee",
+    "from": 189,
+    "url": "https://www.kaffebox.no/product/githiga-aa-kenya-filter-quo-coffee/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2026/11/quo-coffee-githiga-aa-kenya-filter-coffee-200g-bag-247x296.jpg"
   }
 ]
