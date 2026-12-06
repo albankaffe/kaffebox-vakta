@@ -16750,5 +16750,539 @@
     "from": 2195,
     "url": "https://www.kaffebox.no/product/1zpresso-x-ultra-manual-coffee-grinders/",
     "img": "https://www.kaffebox.no/wp-content/uploads/2023/08/1zpresso-x-ultra-manual-coffee-grinder-black-with-bag-247x296.jpg"
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "utsolgt",
+    "id": 274870,
+    "name": "Acaia Protective Film for Pearl Series"
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "utsolgt",
+    "id": 339009,
+    "name": "Fjåk 50 % Milk &amp; Brown Cheese Craft Chocolate Bar"
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "paa_lager",
+    "id": 428316,
+    "name": "Höganäs Chocolate 53% Dark milk &amp; Bourbon Vanilla"
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "utsolgt",
+    "id": 457401,
+    "name": "Fjåk 72% Single Origin Dark Nicaragua Drinking Chocolate"
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "utsolgt",
+    "id": 477110,
+    "name": "Yellow Gesha, Peru Filter &#8211; Piritu Coffee"
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 19547,
+    "name": "Scandinavian Specialty Coffee Advent Calendar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 83763,
+    "name": "Chemex Bonded Filters FS-100, Pre-Folded Squares (6 to 10 Cup)",
+    "n": 5
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 179138,
+    "name": "Aeropress Coffee Maker &#8211; Original",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 186102,
+    "name": "Aeropress Go",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 195878,
+    "name": "Origami Dripper Holder &#8211; Wood",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 201130,
+    "name": "Kalita Wave Filter size 155 &#8211; bag of 100",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 203510,
+    "name": "1Zpresso J Manual Coffee Grinder / manuell kaffekvern",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 211402,
+    "name": "april Ceramic Brewer",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 244875,
+    "name": "Kruve Brewler",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 247630,
+    "name": "Hario V60 Filter Paper Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 247880,
+    "name": "Hario Drip Tray",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 273775,
+    "name": "KaffeBox Barista Cloth",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 274870,
+    "name": "Acaia Protective Film for Pearl Series",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 279783,
+    "name": "Timemore V02 Crystal Eye Brewer Set",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 282509,
+    "name": "Fjåk Sjokolade &#8211; Nordic tasting gift box",
+    "n": 3
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 290080,
+    "name": "Friis-Holm La Dalia 85% The Lazy Growers Blend",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 305035,
+    "name": "Fjåk Sjokolade &#8211; Single Origin 100% Uganda Drinking Chocolate",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 306365,
+    "name": "RAVN Espresso Needle Distribution Tool",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 314124,
+    "name": "Standout Chocolate Liquorice &amp; Beech Smoked Sea Salt 67%",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 314132,
+    "name": "Standout Chocolate Belize Maya Mountain 70%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 316147,
+    "name": "Original Beans Virunga 70% BIO",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 320942,
+    "name": "Flair Brew Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 323202,
+    "name": "Cafede Kona Copper &#038; Walnut Brew Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 334652,
+    "name": "Normcore WDT Distribution Tool V3 with Stand",
+    "n": 4
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 337123,
+    "name": "RAVN Puck Screen 53.5mm &#8211; 1.7mm &#8211; 150μm",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 339009,
+    "name": "Fjåk 50 % Milk &amp; Brown Cheese Craft Chocolate Bar",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 340788,
+    "name": "Subminimal Flick WDT Tool",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 342357,
+    "name": "Zotter Labooko Chocolate Advent Calendar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 343734,
+    "name": "Aerobie AeroPress XL Paper Filters",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 346563,
+    "name": "The Physics of Filter Coffee &#8211; Jonathan Gagné",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 346942,
+    "name": "Fjåk Wild Mushroom – Milk Chocolate 45%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 352682,
+    "name": "Cafec Premium Coffee Filter for Aeropress",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 355690,
+    "name": "Sibarist Booster 45 For Flatbed Drippers",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 356431,
+    "name": "Timemore Black Mirror 3 Coffee Brew Scale",
+    "n": 6
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 358168,
+    "name": "Timemore Black Mirror Mini Espresso Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 361523,
+    "name": "1Zpresso Q Air Manual Coffee Grinder",
+    "n": 4
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 364701,
+    "name": "Georgia Ramon Guatemala Milk Chocolate 55%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 368762,
+    "name": "CAFEC Abaca Plus Deep 27 Coffee Filter",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 372363,
+    "name": "Normcore WDT Distribution Tool Replacement Needles",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 380675,
+    "name": "Standout Chocolate Dark Milk Madagascar Sambirano 60%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 380687,
+    "name": "Standout Chocolate Nordic Nature Spruce Shoots 66%",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 380689,
+    "name": "Standout Chocolate Caramelized Goat Cheese 58%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 380690,
+    "name": "Standout Chocolate Saffron 70%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 380691,
+    "name": "Standout Chocolate Nordic Autumn Apple 61%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 388352,
+    "name": "Profitec American Walnut Cleaning Brush",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 406495,
+    "name": "Morin Cocoa powder Madagascar 100% (200g) Organic",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 421250,
+    "name": "The Physics of Espresso &#8211; Jonathan Gagné",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 426559,
+    "name": "Morin Cocoa powder Vietnam 100% (200g)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 426561,
+    "name": "Morin cocoa powder Peru Chanchamayo 100% (200 gr) BIO",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "paafyll",
+    "id": 428309,
+    "name": "Höganäs Chocolate 70% Dark Chocolate Bar",
+    "n": 32
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "paafyll",
+    "id": 428316,
+    "name": "Höganäs Chocolate 53% Dark milk &amp; Bourbon Vanilla",
+    "n": 29
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 439657,
+    "name": "Timemore C5S Pro Manual Coffee Grinder with Foldable Handle",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 439664,
+    "name": "Timemore C3S Pro Max Manual Coffee Grinder with Foldable Handle",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 453619,
+    "name": "Zotter Hand-scooped Salted Caramel",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 456379,
+    "name": "Fjorden Sjokolade Milk Chocolate with Hazelnuts Limited Edition",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 457401,
+    "name": "Fjåk 72% Single Origin Dark Nicaragua Drinking Chocolate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 457409,
+    "name": "Fjåk Tanzania Cinnamon Fermented Dark Chocolate (70%)",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 457494,
+    "name": "Timemore C5 ESP Manual Espresso Grinder with Foldable Handle",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 474083,
+    "name": "Loveramics Espresso Shot Jug 100ml",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 474163,
+    "name": "Cafe Concetto Superfine Moka Disc 57.5 mm",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 474312,
+    "name": "Alaka Korchema, Ethiopia Filter &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 474314,
+    "name": "Monkaaba, Colombia Decaf &#8211; Quo Coffee",
+    "n": 3
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 477110,
+    "name": "Yellow Gesha, Peru Filter &#8211; Piritu Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 477134,
+    "name": "La Independencia, El Salvador Filter &#8211; Lippe",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 477866,
+    "name": "Morin Cocoa powder Ivory Coast 100% (200g)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 478776,
+    "name": "Leonardo&#8217;s Catucaí, Brazil &#8211; Quo Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 478777,
+    "name": "Happy Holidays, Colombia Filter &#8211; Quo Coffee",
+    "n": 3
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 480687,
+    "name": "Julekaffe, Guatemala Filter &#8211; Mjøsen Kaffe",
+    "n": 3
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 480688,
+    "name": "Julekaffe, Ethiopia Filter &#8211; Mjøsen Kaffe",
+    "n": 4
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 481911,
+    "name": "Alo Bore, Ethiopia Omni &#8211; Tanat Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 481912,
+    "name": "Finca Capri, Colombia Omni &#8211; Tanat Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-06T15:10:10",
+    "kind": "solgt",
+    "id": 481970,
+    "name": "Jorge&#8217;s Farm Blend, Guatemala Espresso &#8211; Quo Coffee",
+    "n": 4
   }
 ]
