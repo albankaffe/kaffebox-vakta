@@ -19626,5 +19626,1729 @@
     "from": 19950,
     "url": "https://www.kaffebox.no/product/profitec-move-espresso-machine-with-double-boiler-base-black/",
     "img": "https://www.kaffebox.no/wp-content/uploads/2024/09/Profitec-Move-Espresso-Machine-base-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "utsolgt",
+    "id": 113175,
+    "name": "Hario Coffee Server 600 Olive Wood"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "pris",
+    "id": 279783,
+    "name": "Timemore V02 Crystal Eye Brewer Set",
+    "from": 395,
+    "to": 439,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 395,
+    "toRegular": 439
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 298642,
+    "name": "Fjåk Sjokolade &#8211; 70% dark Madagascar Åkesson’s Estate Specialty Chocolate Bar"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 305026,
+    "name": "Fjåk Sjokolade &#8211; Single Origin 70% dark Tanzania Drinking chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 305028,
+    "name": "Fjåk Sjokolade &#8211; 70% Dark Orange Drinking chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 305035,
+    "name": "Fjåk Sjokolade &#8211; Single Origin 100% Uganda Drinking Chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "utsolgt",
+    "id": 314131,
+    "name": "Standout Chocolate Nordic Nature Sugar Kelp &#38; Sea Salt 66%"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 339009,
+    "name": "Fjåk 50 % Milk &amp; Brown Cheese Craft Chocolate Bar"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "utsolgt",
+    "id": 346563,
+    "name": "The Physics of Filter Coffee &#8211; Jonathan Gagné"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 346943,
+    "name": "Fjåk Cinnamon Roll – Milk Chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "utsolgt",
+    "id": 380759,
+    "name": "Zotter Labooko Variation &#8220;Milk Chocolates&#8221; – with Virtual Tasting (10 x 8g)"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 392974,
+    "name": "Fjåk Caramelised white Norwegian gingerbread"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 436665,
+    "name": "Fjåk White Caramelized &amp; Brown Cheese Drinking Chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 457401,
+    "name": "Fjåk 72% Single Origin Dark Nicaragua Drinking Chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paa_lager",
+    "id": 467410,
+    "name": "Fjåk 85% Single Origin Dark Thailand Drinking Chocolate"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "utsolgt",
+    "id": 480688,
+    "name": "Julekaffe, Ethiopia Filter &#8211; Mjøsen Kaffe"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "ny",
+    "id": 482996,
+    "name": "Auro Paquibato Dark Chocolate 90%",
+    "to": 109
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "ny",
+    "id": 483089,
+    "name": "Normcore Compact Espresso Knock Box",
+    "to": 0
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "ny",
+    "id": 483266,
+    "name": "Fellow Stagg EKG Pro Replacement Kettle",
+    "to": 1239
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "ny",
+    "id": 483267,
+    "name": "Fellow Stagg EKG Pro Replacement Base",
+    "to": 1819
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "ny",
+    "id": 483313,
+    "name": "Profitec Descaling Powder 10 x 30 g",
+    "to": 0
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "ny",
+    "id": 483332,
+    "name": "Altieri Chombi Geisha Washed, Panama Filter &#8211; Coffea Circulor",
+    "to": 438
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 113175,
+    "name": "Hario Coffee Server 600 Olive Wood",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 127638,
+    "name": "Hario Drip Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 128684,
+    "name": "Chocolate Mystery Box",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 186102,
+    "name": "Aeropress Go",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 195878,
+    "name": "Origami Dripper Holder &#8211; Wood",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 201130,
+    "name": "Kalita Wave Filter size 155 &#8211; bag of 100",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 203510,
+    "name": "1Zpresso J Manual Coffee Grinder / manuell kaffekvern",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 230365,
+    "name": "Simply HARIO V60 Glass Brewing Kit",
+    "n": 3
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 241980,
+    "name": "Hario V60 Drip Decanter",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 267738,
+    "name": "Profitec Tamper Mat",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 273775,
+    "name": "KaffeBox Barista Cloth",
+    "n": 3
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 282496,
+    "name": "Fjåk Sjokolade &#8211; 45% milk nibs &#38; oak smoked salt craft chocolate bar",
+    "n": 24
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 283841,
+    "name": "Gene Cafe CBR-101 Home Coffee Roaster",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 298642,
+    "name": "Fjåk Sjokolade &#8211; 70% dark Madagascar Åkesson’s Estate Specialty Chocolate Bar",
+    "n": 24
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 305026,
+    "name": "Fjåk Sjokolade &#8211; Single Origin 70% dark Tanzania Drinking chocolate",
+    "n": 12
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 305028,
+    "name": "Fjåk Sjokolade &#8211; 70% Dark Orange Drinking chocolate",
+    "n": 12
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 305035,
+    "name": "Fjåk Sjokolade &#8211; Single Origin 100% Uganda Drinking Chocolate",
+    "n": 12
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 305355,
+    "name": "Kuná 82% Esmeraldas Rio Verde",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 314107,
+    "name": "Standout Chocolate Madagascar Sambirano 70%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 314124,
+    "name": "Standout Chocolate Liquorice &amp; Beech Smoked Sea Salt 67%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 314131,
+    "name": "Standout Chocolate Nordic Nature Sugar Kelp &#38; Sea Salt 66%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 314132,
+    "name": "Standout Chocolate Belize Maya Mountain 70%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 315073,
+    "name": "Zotter Labooko 90% Bolivia Craft Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 315943,
+    "name": "Definite Chocolate  80% Öko-Caribe",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 316147,
+    "name": "Original Beans Virunga 70% BIO",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 316208,
+    "name": "Original Beans Arhuaco 82%",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 317725,
+    "name": "Georgia Ramon Pistachio Vegan",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 325290,
+    "name": "RAVN Chill Vibes Double-Walled Coffee Glass",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 325855,
+    "name": "RAVN Espresso 58mm Needle Distributor",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 337123,
+    "name": "RAVN Puck Screen 53.5mm &#8211; 1.7mm &#8211; 150μm",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 339006,
+    "name": "Fjåk 50 % Milk Madagascar craft chocolate bar",
+    "n": 11
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 339007,
+    "name": "Fjåk White &amp; Nibs craft chocolate bar",
+    "n": 12
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 339009,
+    "name": "Fjåk 50 % Milk &amp; Brown Cheese Craft Chocolate Bar",
+    "n": 24
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 339015,
+    "name": "Fjåk 70 % Dark Thai Chilli Craft Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 340788,
+    "name": "Subminimal Flick WDT Tool",
+    "n": 3
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 342285,
+    "name": "Zotter Labooko 68% Togo Craft Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 342353,
+    "name": "Profitec 8.5mm Group Gasket Replacement Part",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 345459,
+    "name": "Georgia Ramon Christmas Spice 70% BIO",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 346563,
+    "name": "The Physics of Filter Coffee &#8211; Jonathan Gagné",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 346943,
+    "name": "Fjåk Cinnamon Roll – Milk Chocolate",
+    "n": 12
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 354937,
+    "name": "NextLevel Pulsar Dripper Filter Papers",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 356431,
+    "name": "Timemore Black Mirror 3 Coffee Brew Scale",
+    "n": 6
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 358168,
+    "name": "Timemore Black Mirror Mini Espresso Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 361523,
+    "name": "1Zpresso Q Air Manual Coffee Grinder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 363115,
+    "name": "TastyBox Single Shipment",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 368108,
+    "name": "BaristaHustle WDT Comb",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 370769,
+    "name": "Origami x Hario Glass Coffee Server",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 372297,
+    "name": "Normcore Barista Cleaning Blower",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 377941,
+    "name": "Kinu M47 Rebel Manual Coffee Grinder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 380091,
+    "name": "Friis-Holm Chokolade Madagascar 64% Fast Dried",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 380104,
+    "name": "Friis-Holm Chokolade O&#8217;Payo Milk 50 %",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 380689,
+    "name": "Standout Chocolate Caramelized Goat Cheese 58%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 380691,
+    "name": "Standout Chocolate Nordic Autumn Apple 61%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 380759,
+    "name": "Zotter Labooko Variation &#8220;Milk Chocolates&#8221; – with Virtual Tasting (10 x 8g)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 392974,
+    "name": "Fjåk Caramelised white Norwegian gingerbread",
+    "n": 12
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 400511,
+    "name": "Fjåk Indonesia 70 % Dark Chocolate Limited Edition",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 401258,
+    "name": "Fellow Aiden Precision Coffee Maker Batch Brew Filter",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 410375,
+    "name": "Barista Hustle Milk Steaming Pitcher 2.0 &#8211; 600ml",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 412931,
+    "name": "AeroPress Organizer Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 420321,
+    "name": "IMS E&#38;B Lab Precision Shower Screen",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 426685,
+    "name": "Fjorden Sjokolade Mana 90% Dark",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 428316,
+    "name": "Höganäs Chocolate 53% Dark milk &amp; Bourbon Vanilla",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 434695,
+    "name": "KBX Grounds Tower &#8211; Floor Standing Espresso Knockbox",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 436479,
+    "name": "Hario My Cafe Drip Filter Portable One-Cup Drip Bags",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 436665,
+    "name": "Fjåk White Caramelized &amp; Brown Cheese Drinking Chocolate",
+    "n": 6
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 439657,
+    "name": "Timemore C5S Pro Manual Coffee Grinder with Foldable Handle",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 446861,
+    "name": "AeroPress Gold Tone Stainless Steel Filter",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 454122,
+    "name": "KaffeBox Coffee Bean Tube / Cellar",
+    "n": 3
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 454734,
+    "name": "BOOKOO Themis Ultra Coffee Scale",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 454744,
+    "name": "BOOKOO Themis Ultra Coffee Scale Case",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 457401,
+    "name": "Fjåk 72% Single Origin Dark Nicaragua Drinking Chocolate",
+    "n": 6
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 457403,
+    "name": "Fjåk White Chocolate Pavlova Party Limited Edition",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 457409,
+    "name": "Fjåk Tanzania Cinnamon Fermented Dark Chocolate (70%)",
+    "n": 46
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 457411,
+    "name": "Fjåk Sichuan Pepper Milk Chocolate (50%)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 463960,
+    "name": "Moccamaster Paper Filters #4",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 464013,
+    "name": "APAX LAB x TANAT Lucid 2.1 Mineral Concentrate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "paafyll",
+    "id": 467410,
+    "name": "Fjåk 85% Single Origin Dark Thailand Drinking Chocolate",
+    "n": 6
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 473201,
+    "name": "La Marzocco Linea Cappuccino Cup with Saucer",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 474312,
+    "name": "Alaka Korchema, Ethiopia Filter &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 474314,
+    "name": "Monkaaba, Colombia Decaf &#8211; Quo Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 474600,
+    "name": "Urnex Grindz Grinder Cleaner 430g",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 477134,
+    "name": "La Independencia, El Salvador Filter &#8211; Lippe",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 477507,
+    "name": "Nandi Hills, Kenya Espresso &#8211; Guido Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 478777,
+    "name": "Happy Holidays, Colombia Filter &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 480688,
+    "name": "Julekaffe, Ethiopia Filter &#8211; Mjøsen Kaffe",
+    "n": 3
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 481077,
+    "name": "Brita AquaAroma Crema Water Filter Cartridge for ECM and Profitec",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 481911,
+    "name": "Alo Bore, Ethiopia Omni &#8211; Tanat Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 481912,
+    "name": "Finca Capri, Colombia Omni &#8211; Tanat Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 481970,
+    "name": "Jorge&#8217;s Farm Blend, Guatemala Espresso &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 482969,
+    "name": "Chelbesa, Ethiopia Omni &#8211; Experience Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 482971,
+    "name": "Gloria Gummerus Peaberry, Kenya Filter &#8211; Experience Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "solgt",
+    "id": 482972,
+    "name": "Wahyu Setiono, Indonesia Filter &#8211; Experience Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 234179,
+    "name": "Svenska Kakao Dark Milk 55% Craft Chocolate Bar",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/svenska-kakaobolaget-dark-milk-55/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2021/05/svenska-kakaobolaget-dark-milk-55-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 284389,
+    "name": "Morin Jamaique Marvia 63%",
+    "from": 75,
+    "url": "https://www.kaffebox.no/product/a-morin-jamaique-marvia-63/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2022/09/Dark-chocolate-bar-Jamaica-Marvia-63-100g-247x296.jpeg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 284496,
+    "name": "Chocolate Makers Puur 75%",
+    "from": 75,
+    "url": "https://www.kaffebox.no/product/chocolate-makers-puur-75/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2022/09/chocolade-makers75-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 286030,
+    "name": "omNom Madagascar 66%",
+    "from": 109,
+    "url": "https://www.kaffebox.no/product/omnom-madagascar-66-2/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2022/09/omnom-chocolate-1-247x296.webp"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 305372,
+    "name": "Kuná 71% Coffee Nibs",
+    "from": 69,
+    "url": "https://www.kaffebox.no/product/kuna-71-coffee-nibs/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/02/Kuna-coffee-71-coffee-nibs-247x296.webp"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 305376,
+    "name": "Kuná 71% Cardamom Salt",
+    "from": 69,
+    "url": "https://www.kaffebox.no/product/kuna-71-cardamom-salt/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/02/Kuna-cardamom-71-cardamom-salt-247x296.webp"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 311082,
+    "name": "Latitude Craft Chocolate &#8211; Bukonzo",
+    "from": 83,
+    "url": "https://www.kaffebox.no/product/latitude-craft-chocolate-bukonzo/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/04/Bukonzo_Coffee_70__70g_-_Latitude_Craft_Chocolate-247x296.webp"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 311084,
+    "name": "Latitude Craft Chocolate &#8211; White Caramel",
+    "from": 79,
+    "url": "https://www.kaffebox.no/product/latitude-craft-chocolate-white-caramel/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/04/WhiteCaramel40__70g-LatitudeCraftChocolate-247x296.webp"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 315825,
+    "name": "Auro Dark Milk Luna Single Varietal 50%",
+    "from": 106,
+    "url": "https://www.kaffebox.no/product/auro-dark-milk-luna-single-varietal-50/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/auro-luna-247x296.webp"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 315993,
+    "name": "Morin Venezuela Occumare 70%",
+    "from": 89,
+    "url": "https://www.kaffebox.no/product/morin-venezuela-occumare-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Morin-venezuela-ocumare-70-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 315996,
+    "name": "Morin Nicaragua Nicalizo 70%",
+    "from": 89,
+    "url": "https://www.kaffebox.no/product/morin-nicaragua-nicalizo-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Morin-Nicaragua-Nicalizo-front-800x800-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316015,
+    "name": "Morin Java Arjuna 70%",
+    "from": 92,
+    "url": "https://www.kaffebox.no/product/morin-java-arjuna-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Morin-java-arjuna-70-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316022,
+    "name": "Mesjokke Limited Edition #3 (Honduras)",
+    "from": 96,
+    "url": "https://www.kaffebox.no/product/mesjokke-limited-edition-no-no-no-72/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Mesjokke-limited-edition-no-no-no-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316028,
+    "name": "Mesjokke Swinging Sunrise 72%",
+    "from": 80,
+    "url": "https://www.kaffebox.no/product/mesjokke-swinging-sunrise-72/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Mesjokke-swinging-sunrise-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316099,
+    "name": "Naïve Rough Ground 75% BIO",
+    "from": 92,
+    "url": "https://www.kaffebox.no/product/naive-rough-ground-75-bio/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Naive-Rough-Ground-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316130,
+    "name": "Naïve Goldenberry &amp; Banana 61%",
+    "from": 92,
+    "url": "https://www.kaffebox.no/product/naive-goldenberry-banana-61/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Naive-Golden-Berry-Banana-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316135,
+    "name": "Naïve Lemon Liquorice 66%",
+    "from": 92,
+    "url": "https://www.kaffebox.no/product/naive-lemon-liquorice-66/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Naive-lemon-liquorice-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316140,
+    "name": "Naïve Black Sauna – Smoked Chocolate 70%",
+    "from": 118,
+    "url": "https://www.kaffebox.no/product/naive-black-sauna-smoked-chocolate-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Naive-BlackSauna-70-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316143,
+    "name": "Original Beans Beni Wild 66% BIO",
+    "from": 92,
+    "url": "https://www.kaffebox.no/product/original-beans-beni-wild-66-bio/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Original-Beans-Beni-Wild-front-800x800-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316227,
+    "name": "Pure Chocolate Dark Chocolate 84%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/pure-chocolate-dark-chocolate-84/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/PCJ0010-PureChocolate-Dark-Chocolate-84-front-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316241,
+    "name": "Pure Chocolate Dark Mylk with Coconut 57%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/pure-chocolate-dark-mylk-with-coconut-57/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/PCJ0040-PureChocolate-Dark-Mylk-Chocolate-Coconut-57-front-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316243,
+    "name": "Pure Chocolate Dark Chocolate with Lemongrass 70%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/316243/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/PCJ0070-PureChocolate-Dark-Chocolate-Lemon-Grass-70-front-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316245,
+    "name": "Pure Chocolate Dark Chocolate with Slow Roasted Nibs 68%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/pure-chocolate-dark-chocolate-with-slow-roasted-nibs-68/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/PCJ0080-PureChocolate-Dark-Chocolate-Roasted-Nibs-68-front-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316249,
+    "name": "Soklet Dark 100%",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/soklet-dark-100/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Soklet-100-Dark-front-1500x1500-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316261,
+    "name": "Soklet Dark 82%",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/soklet-dark-82/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Soklet-dark-82-front-800x800-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316270,
+    "name": "Soklet Dark 70%",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/soklet-dark-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Soklet-dark-70-front-800x800-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316272,
+    "name": "Soklet Bhut Jolokia Chili 70%",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/soklet-bhut-jolokia-chili-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Soklet-Bhut-Jolokia-front-850x850-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316279,
+    "name": "Soklet 70% Dark with Black Garlic",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/soklet-70-dark-with-black-garlic/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Soklet-Black-garlic-Front-1500x1500-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 316282,
+    "name": "Soklet 70% Dark with Hibiscus and Pumpkin Seeds",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/soklet-70-dark-with-hibiscus-and-pumpkin-seeds/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Soklet-Hibiscus-Front-1500x1500-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 319009,
+    "name": "Georgia Ramon Haïti Dark 80%",
+    "from": 109,
+    "url": "https://www.kaffebox.no/product/georgia-ramon-haiti-dark-80/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/GR-Haiti-80-front-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 319344,
+    "name": "Morin Peru Chanchamayo 63%",
+    "from": 74,
+    "url": "https://www.kaffebox.no/product/a-morin-peru-chanchamayo-100/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/Morin-Peru-Chanchamayo-63-front-800x800-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345462,
+    "name": "Krakakoa Dark Milk Chocolate &amp; Ginger 52% Craft Chocolate Bar",
+    "from": 75,
+    "url": "https://www.kaffebox.no/product/krakakoa-dark-milk-chocolate-ginger-52/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Krakakoa-dark-milk-chocolate-ginger-52-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345463,
+    "name": "Krakakoa Dark Milk Chocolate &amp; Coffee 40% Craft Chocolate Bar",
+    "from": 75,
+    "url": "https://www.kaffebox.no/product/krakakoa-dark-milk-chocolate-coffee-40/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Krakakoa-Milk-Chocolate-coffee-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345480,
+    "name": "Naïve BBQ Spices 65%",
+    "from": 108,
+    "url": "https://www.kaffebox.no/product/naive-bbq-spices-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Naive-BBQ-Spice-65-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345481,
+    "name": "Naïve Dark Chocolate with Soursop 67%",
+    "from": 108,
+    "url": "https://www.kaffebox.no/product/naive-dark-chocolate-with-soursop-67/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Naive-soursoup-67-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345482,
+    "name": "Naïve Ambrosia 65%",
+    "from": 108,
+    "url": "https://www.kaffebox.no/product/naive-ambrosia-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Naive-ambrosia-65-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345483,
+    "name": "Naïve Porcini 62%",
+    "from": 108,
+    "url": "https://www.kaffebox.no/product/naive-porcini-62/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Naive-Porcini-62-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345484,
+    "name": "Naïve Kefir 50%",
+    "from": 108,
+    "url": "https://www.kaffebox.no/product/naive-kefir-50/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/naive-kefir-50-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345485,
+    "name": "Naïve Molecules Purple 75%",
+    "from": 108,
+    "url": "https://www.kaffebox.no/product/naive-molecules-purple-75/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Naive-molecules-purple-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345486,
+    "name": "Ocelot Black Cherry Chocolate 70% BIO",
+    "from": 96,
+    "url": "https://www.kaffebox.no/product/ocelot-black-cherry-chocolate-70-bio/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/Black-Cherry-product-on-White-247x296.jpeg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 345488,
+    "name": "Pure Chocolate Dark Chocolate with Jerk Seasoning 70%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/pure-chocolate-dark-chocolate-with-jerk-seasoning-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/10/pure-chocolate-jerk-seasoning-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351163,
+    "name": "Chocolate Makers 68% Congo Craft Chocolate Bar",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/chocolate-makers-68-congo-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/chocolate-makers-congo-68-1-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351164,
+    "name": "Chocolate Makers 80% Peru Awajún Craft Chocolate Bar",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/chocolate-makers-80-peru-awajun-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/chocolate-makers-PERU-80--247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351392,
+    "name": "Menakao Madagascar Chocolate 63% Cocoa Nibs &#38; Sea Salt Craft Chocolate Bar",
+    "from": 76,
+    "url": "https://www.kaffebox.no/product/menakao-madagascar-chocolate-63-cocoa-nibs-sea-salt/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/Menakao-Chocolate-Madagascar_63_cocoa-nibs-sea-salt-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351394,
+    "name": "Menakao Madagascar Chocolate 45% Madagascan Vanilla Craft Chocolate Bar",
+    "from": 76,
+    "url": "https://www.kaffebox.no/product/menakao-chocolate-madagascan-vanilla/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/Menakao-Chocolate-Madagascar_45_madagascan-vanilla-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351698,
+    "name": "Pralus Madagascar 75 % Craft Chocolate Bar",
+    "from": 122,
+    "url": "https://www.kaffebox.no/product/pralus-madagascar-75-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/pralus-75-madagascar-craft-chocolate-bar-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351700,
+    "name": "Pralus São Tomé 75% Craft Chocolate Bar",
+    "from": 122,
+    "url": "https://www.kaffebox.no/product/pralus-sao-tome-75-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/pralus-75-sao-tome-1-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 351702,
+    "name": "Pralus 80% Fortissima Craft Chocolate Bar",
+    "from": 122,
+    "url": "https://www.kaffebox.no/product/pralus-80-fortissima-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/pralus-80-fortissima-craft-chocolate-bar-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 352323,
+    "name": "Svenska Kakao Darkness 100 % Tanzania Craft Chocolate Bar",
+    "from": 90,
+    "url": "https://www.kaffebox.no/product/svenska-kakao-darkness-100-tanzania-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/svenska-kakao-darkness-100-tanzania-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 352459,
+    "name": "Origines Chocolate Makers 92% Liberia Craft Chocolate Bar",
+    "from": 93,
+    "url": "https://www.kaffebox.no/product/origines-chocolate-makers-92-liberia-craft-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/origines-chocolate-makers-92-dark-chocolate-liberia-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 352464,
+    "name": "Origines Chocolate Makers 70% Organic Dark Chocolate with Almonds",
+    "from": 112,
+    "url": "https://www.kaffebox.no/product/origines-chocolate-makers-70-organic-dark-chocolate-with-almonds/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/origines-chocolate-makers-70-valencia-almonds-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 352465,
+    "name": "Origines Chocolate Makers 70% Organic Dark Chocolate with Hazelnuts",
+    "from": 112,
+    "url": "https://www.kaffebox.no/product/origines-chocolate-makers-70-organic-dark-chocolate-with-hazelnuts/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/12/origines-chocolate-makers-70-hazelnuts-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 363492,
+    "name": "Auro Fiesta Collection Pack of 4 fine Filipino chocolates",
+    "from": 138,
+    "url": "https://www.kaffebox.no/product/auro-fiesta-collection-pack-of-4-fine-filipino-chocolates/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/Auro-Fiesta-Collection-Chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 363494,
+    "name": "Chocolat Madagascar Fine Milk Chocolate with Cashew 50%",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/chocolat-madagascar-fine-milk-chocolate-with-cashew-50/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/chocolat-madagascar-fine-milk-chocolate-cashew-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 363499,
+    "name": "Morin Venezuela Porcelana 100%  Dark Chocolate",
+    "from": 110,
+    "url": "https://www.kaffebox.no/product/morin-venezuela-porcelana-100-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/morin-venezuela-porcelana-100-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 363501,
+    "name": "Latitude Dark Milk Chocolate 49%",
+    "from": 80,
+    "url": "https://www.kaffebox.no/product/latitude-dark-milk-chocolate-49/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/Latitude-Dark-Milk-chocolate-uganda-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 363504,
+    "name": "Pure Chocolate Dark Chocolate with Jamaican Rum 65%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/pure-chocolate-dark-chocolate-with-jamaican-rum-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/pure-chocolate-jamaica-dark-chocolate-with-Jamaican-Rum-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 363507,
+    "name": "Chocolat Madagascar Vegan with Cashew 65%",
+    "from": 90,
+    "url": "https://www.kaffebox.no/product/chocolat-madagascar-vegan-with-cashew-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/chocolat-madagascar-vegan-milc-cashew-65-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 364703,
+    "name": "Millésime India 74% Dark Chocolate",
+    "from": 66,
+    "url": "https://www.kaffebox.no/product/millesime-india-74-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/Millesime-India-74-dark-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 364706,
+    "name": "Millésime Dominican Republic 75%",
+    "from": 66,
+    "url": "https://www.kaffebox.no/product/millesime-dominican-republic-75/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/Millesime-DR-75-dark-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 364717,
+    "name": "Theo &#38; Philo – Dark Chocolate with Calamansi 65%",
+    "from": 67,
+    "url": "https://www.kaffebox.no/product/theo-philo-dark-chocolate-with-calamansi-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/Theo-Philo-Calamansi-65-dark-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 364718,
+    "name": "Theo &#38; Philo – Dark Chocolate with Mango, Chili and Cocoa Nibs 65%",
+    "from": 67,
+    "url": "https://www.kaffebox.no/product/theo-philo-dark-chocolate-with-mango-chili-and-cocoa-nibs-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/03/Theo-Philo-Mango-Chili-Cacao-Nibs-65-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367926,
+    "name": "Maraná Piura 70% Dark Chocolate",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/marana-piura-70-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-peru-70-247x296.png"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367927,
+    "name": "Maraná Piura 80% Dark Chocolate",
+    "from": 105,
+    "url": "https://www.kaffebox.no/product/marana-piura-80-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-peru-80-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367928,
+    "name": "Maraná San Martin 70% Dark Chocolate",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/marana-san-martin-70-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-san-martin-70-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367929,
+    "name": "Maraná San Martin 80% Dark Chocolate",
+    "from": 105,
+    "url": "https://www.kaffebox.no/product/marana-san-martin-80-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-san-martin-80-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367930,
+    "name": "Maraná Cusco Lait 50% Milk Chocolate",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/marana-cusco-lait-50-milk-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-cusco-pery-50-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367931,
+    "name": "Maraná Cusco Lait 70% Dark Chocolate",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/marana-cusco-lait-70-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-cusco-pery-70-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367932,
+    "name": "Maraná Cusco Lait 80% Dark Chocolate",
+    "from": 105,
+    "url": "https://www.kaffebox.no/product/marana-cusco-lait-80-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marana-craft-chocolate-cusco-pery-80-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367939,
+    "name": "Marou Ben Tre 78% Single Origin Dark Chocolate",
+    "from": 84,
+    "url": "https://www.kaffebox.no/product/marou-ben-tre-78-single-origin-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marou-ben-tre-78-chocolate-vietnam-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367941,
+    "name": "Marou Coconut Milk 55% Ben Tre Dark Chocolate",
+    "from": 90,
+    "url": "https://www.kaffebox.no/product/marou-coconut-milk-55-ben-tre-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/marou-ben-tre-55-coconut-milk-chocolate-vietnam-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 367967,
+    "name": "Origines Monrovia 70% Dark Chocolate",
+    "from": 82,
+    "url": "https://www.kaffebox.no/product/origines-monrovia-70-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/04/origines-chocolate-makers-monrovia-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 379353,
+    "name": "Naïve Dark Milk Chocolate with Durian 61%",
+    "from": 138,
+    "url": "https://www.kaffebox.no/product/naive-dark-milk-chocolate-with-durian-61/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/08/naive-dark-chocolate-durian-247x296.png"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 379354,
+    "name": "Naïve Flat White – Coffee Chocolate 61%",
+    "from": 115,
+    "url": "https://www.kaffebox.no/product/naive-flat-white-coffee-chocolate-61/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/08/Naive-Flat-White-coffee-chocolate-247x296.png"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 379358,
+    "name": "Pure Chocolate Dark Chocolate with Coffee 70%",
+    "from": 99,
+    "url": "https://www.kaffebox.no/product/pure-chocolate-dark-chocolate-with-coffee-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/08/PureChocolate-Dark-Chocolate-Coffee-70-247x296.png"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 379359,
+    "name": "Krakakoa Chocolate Gift Box Indonesia",
+    "from": 388,
+    "url": "https://www.kaffebox.no/product/krakakoa-gift-box/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/08/Krakakoa-indonesia-gift-box-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 380549,
+    "name": "Svenska Kakao Dark Chocolate 71% Cardamum",
+    "from": 60,
+    "url": "https://www.kaffebox.no/product/svenska-kakao-dark-chocolate-71-cardamum/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/09/dark-chocolate-bar-cardamom-svenska-kakao-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 380550,
+    "name": "Svenska Kakao Peru Ucauali 85% Dark Chocolate",
+    "from": 60,
+    "url": "https://www.kaffebox.no/product/svenska-kakao-peru-ucauali-85-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/09/Svenska-Kakao-Ucayali-Peru-85-Dark-Chocolate-Bar-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 380553,
+    "name": "Svenska Kakao Uganda 90% Dark Chocolate",
+    "from": 60,
+    "url": "https://www.kaffebox.no/product/svenska-kakao-uganda-90-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/09/uganda-90-svenska-kakao-kaffebox-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393076,
+    "name": "Encuentro Madagascar 70% Bejofo Dark Chocolate",
+    "from": 134,
+    "url": "https://www.kaffebox.no/product/encuentro-madagascar-70-bejofo-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/sjokobox-encuentro-70-bejofo-madagascar-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393077,
+    "name": "Encuentro Guatemala 70% Asochivite Dark Chocolate",
+    "from": 134,
+    "url": "https://www.kaffebox.no/product/encuentro-guatemala-70-asochivite-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/sjokobox-encuentro-70-guatemala-asochivite-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393078,
+    "name": "Encuentro El Salvador 70% Hacienda Comalapa Dark Chocolate",
+    "from": 134,
+    "url": "https://www.kaffebox.no/product/encuentro-el-salvador-70-hacienda-comalapa-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/sjokobox-encuentro-70-el-salvador-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393079,
+    "name": "Encuentro Dominican Republic 100% Dark Chocolate",
+    "from": 134,
+    "url": "https://www.kaffebox.no/product/encuentro-dominican-republic-100-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/sjokobox-encuentro-100-dom-rep-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393374,
+    "name": "Maraná Tasting Box Peru 70% Dark Chocolate 3 Units",
+    "from": 182,
+    "url": "https://www.kaffebox.no/product/marana-tasting-box-peru-70-dark-chocolate-3-units/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/marana_tasting_box_peru-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393375,
+    "name": "Maraná Single Origin Peru 50% Milk Chocolate",
+    "from": 100,
+    "url": "https://www.kaffebox.no/product/marana-single-origin-peru-50-milk-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/marana-50-milk-chocolate-peru-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 393376,
+    "name": "Marou Set of 6 Single Origin Chocolate Bars",
+    "from": 280,
+    "url": "https://www.kaffebox.no/product/marou-set-of-6-single-origin-chocolate-bars/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/marou-vietnam-tasting-kit-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394362,
+    "name": "Pralus La Javanese bar 75% Dark Chocolate",
+    "from": 122,
+    "url": "https://www.kaffebox.no/product/pralus-la-javanese-bar-75-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/Pralus_75_dark_chocolateTablette_-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394364,
+    "name": "Pralus Ghana 75% Dark Chocolate",
+    "from": 122,
+    "url": "https://www.kaffebox.no/product/pralus-ghana-75-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/Ghana-pralus-75-dark-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394365,
+    "name": "Auro Salted Peanut with Plant-Based 47% Milk Chocolate 60G",
+    "from": 81,
+    "url": "https://www.kaffebox.no/product/auro-salted-peanut-with-plant-based-47-milk-chocolate-60g/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/Heritage_SaltedPeanut_auro-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394366,
+    "name": "Auro Calamansi Cheesecake with Plant-Based 34% White Chocolate 60G",
+    "from": 81,
+    "url": "https://www.kaffebox.no/product/auro-calamansi-cheesecake-with-plant-based-34-white-chocolate-60g/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/Heritage_CalamansiCheesecake_60g-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394367,
+    "name": "Auro 32% Roasted White Chocolate Cashew Dulce 60G",
+    "from": 81,
+    "url": "https://www.kaffebox.no/product/auro-32-roasted-white-chocolate-cashew-dulce-60g/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/Heritage_CashewDulce_60g-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394377,
+    "name": "Choba Choba Dark Quinoa Raspberry Chocolate 64%",
+    "from": 104,
+    "url": "https://www.kaffebox.no/product/choba-choba-dark-quinoa-raspberry-chocolate-64/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/choba-choba-raspberry-quinoa-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394378,
+    "name": "Choba Choba Fine Milk 41% Milk Chocolate",
+    "from": 104,
+    "url": "https://www.kaffebox.no/product/choba-choba-fine-milk-41-milk-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/choba-choba-milk-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394379,
+    "name": "Choba Choba Milk Chocolate Caramel Sea Salt 41%",
+    "from": 104,
+    "url": "https://www.kaffebox.no/product/choba-choba-milk-chocolate-caramel-sea-salt-41/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/choba-choba-caramel-sea-salt-41-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394478,
+    "name": "Choba Choba Pure Dark Chocolate 64 %",
+    "from": 104,
+    "url": "https://www.kaffebox.no/product/choba-choba-pure-dark-chocolate-64/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/choba-choba.Elmer_64_dark-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394479,
+    "name": "Choba Choba Pure Dark Chocolate 71%",
+    "from": 104,
+    "url": "https://www.kaffebox.no/product/choba-choba-pure-dark-chocolate-70/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/choba-choba-71-dark-chocolate-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394480,
+    "name": "Choba Choba Dark Chocolate Sea Salt 71%",
+    "from": 104,
+    "url": "https://www.kaffebox.no/product/choba-choba-dark-chocolate-sea-salt-71/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/choba-choba-sea-salt-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394513,
+    "name": "Naïve Xocoatl Ceremonial Aztec Chocolate 65%",
+    "from": 102,
+    "url": "https://www.kaffebox.no/product/naive-xocoatl-ceremonial-aztec-chocolate-65/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/naive-xocoatl-klein-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 394515,
+    "name": "Naïve Dry-Aged Beef Dark Milk Chocolate 62%",
+    "from": 102,
+    "url": "https://www.kaffebox.no/product/naive-dry-aged-beef-dark-milk-chocolate-62/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/12/naive-dry_aged_beef-klein-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 406491,
+    "name": "Ocelot Sea Salt &#8211; 70% dark chocolate",
+    "from": 96,
+    "url": "https://www.kaffebox.no/product/ocelot-sea-salt-70-dark-chocolate/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2025/03/SeaSalt-product-on-White-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 426557,
+    "name": "Mesjokke D.A.R.C. Angel (Winter Spiced) &#8211; 72% Dark Chocolate",
+    "from": 91,
+    "url": "https://www.kaffebox.no/product/mesjokke-d-a-r-c-angel-winter-spice/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2025/10/Mesjokke-winter-spiced-chocolate-247x296.png"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 450045,
+    "name": "Georgia Ramon Tanzania Crunch 100% Dark &#8211; Fine Chocolate Bar",
+    "from": 109,
+    "url": "https://www.kaffebox.no/product/georgia-ramon-tanzania-crunch-100-dark-fine-chocolate-bar/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2026/04/Georgia_Ramon_LB-0056-square-copy-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 482801,
+    "name": "Profitec GO 2.0 Single Boiler Espresso Machine, Black (B-grade)",
+    "from": 10189,
+    "url": "https://www.kaffebox.no/product/profitec-go-2-0-single-boiler-espresso-machine-black-b-grade/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2026/08/profitec-go-2-espresso-machine-black-247x296.jpg"
+  },
+  {
+    "at": "2026-12-11T22:42:32",
+    "kind": "fjernet",
+    "id": 482804,
+    "name": "Flair 58+ Manual Espresso Maker (B-grade)",
+    "from": 5249,
+    "url": "https://www.kaffebox.no/product/flair-58-manual-espresso-maker-b-grade/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2023/05/flair-58-plus-247x296.jpg"
   }
 ]
