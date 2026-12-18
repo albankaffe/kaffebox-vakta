@@ -23973,5 +23973,462 @@
     "id": 482996,
     "name": "Auro Paquibato Dark Chocolate 90%",
     "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "paa_lager",
+    "id": 79891,
+    "name": "KaffeBox Mystery Box"
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "pris",
+    "id": 346577,
+    "name": "Coffee Roasters Companion",
+    "from": 496,
+    "to": 639,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 496,
+    "toRegular": 639
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "pris",
+    "id": 346585,
+    "name": "Coffee Roasting Best Practices",
+    "from": 496,
+    "to": 639,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 496,
+    "toRegular": 639
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "utsolgt",
+    "id": 380916,
+    "name": "Aeropress Coffee Maker &#8211; Go Plus"
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "utsolgt",
+    "id": 387890,
+    "name": "Rattleware Packing / Tamping Mat"
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "utsolgt",
+    "id": 393185,
+    "name": "Wacaco Picopresso Portable Espresso Maker"
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "utsolgt",
+    "id": 416356,
+    "name": "Le Nez du Café Temptation 6 Aromas &#8211; Coffee Aroma Identification Kit"
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "pris",
+    "id": 421248,
+    "name": "The Business of Specialty Coffee &#8211; Maxwell Colonna-Dashwood",
+    "from": 495,
+    "to": 639,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 495,
+    "toRegular": 639
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "pris",
+    "id": 471881,
+    "name": "Water for Coffee (2nd Edition) by Maxwell Dashwood &amp; Christopher H. Hendon",
+    "from": 595,
+    "to": 689,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 595,
+    "toRegular": 689
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "paa_lager",
+    "id": 473639,
+    "name": "Profitec MOVE 2.0 Espresso Machine"
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "ny",
+    "id": 484295,
+    "name": "Comandante Bean Jar Lid &#8211; Replacement Part",
+    "to": 49
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "ny",
+    "id": 484461,
+    "name": "OREA Z1 MK2 Zero-Bypass Brewer",
+    "to": 849
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "ny",
+    "id": 484468,
+    "name": "OREA Flow Regulators for O1 and O2 Brewers",
+    "to": 219
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "ny",
+    "id": 484481,
+    "name": "OREA Z1 X-FILTER Paper Filters",
+    "to": 269
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 203469,
+    "name": "1Zpresso Q Coffee Grinder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 203510,
+    "name": "1Zpresso J Manual Coffee Grinder / manuell kaffekvern",
+    "n": 2
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 203696,
+    "name": "Kinu M47 Phoenix Kaffekvern",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 230372,
+    "name": "Hario V60 Ceramic Dripper 02 Set &#8211; White",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 265857,
+    "name": "Flair Classic Manual Espresso Maker",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 267738,
+    "name": "Profitec Tamper Mat",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 270915,
+    "name": "Cafelat Silicone Group Gasket &#8211; Rancilio",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 270931,
+    "name": "Cafelat Filter Paper",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 298471,
+    "name": "Pourx Oura Smart Light-Guided Coffee Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 305035,
+    "name": "Fjåk Sjokolade &#8211; Single Origin 100% Uganda Drinking Chocolate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 313012,
+    "name": "Matcha Chasen &#8211; Bamboo Whisk",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 314124,
+    "name": "Standout Chocolate Liquorice &amp; Beech Smoked Sea Salt 67%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 319269,
+    "name": "Krakakoa – Chocolate with Sea Salt &amp; Pepper Craft Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 334652,
+    "name": "Normcore WDT Distribution Tool V3 with Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 340788,
+    "name": "Subminimal Flick WDT Tool",
+    "n": 3
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 346943,
+    "name": "Fjåk Cinnamon Roll – Milk Chocolate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 356431,
+    "name": "Timemore Black Mirror 3 Coffee Brew Scale",
+    "n": 2
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 372210,
+    "name": "Normcore Portafilter Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 373633,
+    "name": "G-IOTA DF64 Gen 2 Coffee Grinder",
+    "n": 2
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 380687,
+    "name": "Standout Chocolate Nordic Nature Spruce Shoots 66%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "paafyll",
+    "id": 388352,
+    "name": "Profitec American Walnut Cleaning Brush",
+    "n": 9
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 392974,
+    "name": "Fjåk Caramelised white Norwegian gingerbread",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 393185,
+    "name": "Wacaco Picopresso Portable Espresso Maker",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 393757,
+    "name": "Flair Cafe Kettle",
+    "n": 2
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 394933,
+    "name": "Normcore Espresso Tamping Mat V2",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 406815,
+    "name": "Normcore Pocket Coffee Scale V3",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 415962,
+    "name": "Flair Pod Portafilter",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 416356,
+    "name": "Le Nez du Café Temptation 6 Aromas &#8211; Coffee Aroma Identification Kit",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 426301,
+    "name": "Orea 01 Brewer",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 427924,
+    "name": "The World Atlas of Coffee 3rd Edition &#8211; James Hoffman",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 434918,
+    "name": "KBX Grinder Transit Tube Case",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 446572,
+    "name": "IMS AeroPress Metal Filter Fine 150 Micron",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 446782,
+    "name": "JoeFrex Barista Cloth Kit",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 457164,
+    "name": "Aeropress Filter Holder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 457169,
+    "name": "Cafiza2 Espresso Machine Cleaning Powder 900g",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 457409,
+    "name": "Fjåk Tanzania Cinnamon Fermented Dark Chocolate (70%)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 463520,
+    "name": "ZeroWater 1.7l Water Filtration Jug",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 464013,
+    "name": "APAX LAB x TANAT Lucid 2.1 Mineral Concentrate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 465504,
+    "name": "OREA Stac Steel Cups (2-Pack) 150 ml | Double-Walled Stainless Steel",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 467410,
+    "name": "Fjåk 85% Single Origin Dark Thailand Drinking Chocolate",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 472131,
+    "name": "Femobook Magnetic Brush Replacement Part",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 478776,
+    "name": "Leonardo&#8217;s Catucaí, Brazil &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 481910,
+    "name": "Alo DIGS Project Submerged 72h Natural, Ethiopia Espresso &#8211; Tanat Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 481911,
+    "name": "Alo Bore, Ethiopia Omni &#8211; Tanat Coffee",
+    "n": 4
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 481970,
+    "name": "Jorge&#8217;s Farm Blend, Guatemala Espresso &#8211; Quo Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 482970,
+    "name": "Megadu, Ethiopia Omni &#8211; Experience Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 482971,
+    "name": "Gloria Gummerus Peaberry, Kenya Filter &#8211; Experience Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "solgt",
+    "id": 483966,
+    "name": "Flair 58 Paper Portafilter Filters (100 Pack)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-18T11:55:54",
+    "kind": "fjernet",
+    "id": 426290,
+    "name": "Orea Z1 Zero-Bypass Brewer",
+    "from": 949,
+    "url": "https://www.kaffebox.no/product/orea-z1-zero-bypass-brewer/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2025/09/orea-z1-in-use-247x296.jpg"
   }
 ]
