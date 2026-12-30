@@ -28124,5 +28124,504 @@
     "id": 485015,
     "name": "San Sebastián Castillo, Colombia Filter &#8211; POMA Coffee",
     "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "pris",
+    "id": 352573,
+    "name": "Specialty Coffee Advent Calendar: Best of",
+    "from": 61,
+    "to": 61,
+    "fromMax": 573,
+    "toMax": 401,
+    "fromRegular": 61,
+    "toRegular": 61
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "utsolgt",
+    "id": 356431,
+    "name": "Timemore Black Mirror 3 Coffee Brew Scale"
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "utsolgt",
+    "id": 367837,
+    "name": "Eureka Mignon Dosing Funnel"
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "pris",
+    "id": 430771,
+    "name": "La marzocco Linea Mini R",
+    "from": 61900,
+    "to": 64100,
+    "fromMax": 64100,
+    "toMax": null,
+    "fromRegular": 61900,
+    "toRegular": 64100
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "utsolgt",
+    "id": 442251,
+    "name": "Fellow Aiden Single Brew Basket &#8211; Replacement Part"
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "utsolgt",
+    "id": 476749,
+    "name": "Fellow Espresso WDT Tool"
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "utsolgt",
+    "id": 476751,
+    "name": "Fellow Espresso Tamping Mat"
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 83763,
+    "name": "Chemex Bonded Filters FS-100, Pre-Folded Squares (6 to 10 Cup)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 113213,
+    "name": "HARIO papers replacement filters for Syphon brewing (100)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 153496,
+    "name": "Yama Mini Butane Burner",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 179138,
+    "name": "Aeropress Coffee Maker &#8211; Original",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 201130,
+    "name": "Kalita Wave Filter size 155 &#8211; bag of 100",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 203469,
+    "name": "1Zpresso Q Coffee Grinder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 223171,
+    "name": "Cafetto Organic Grinder Clean",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 246260,
+    "name": "Peakabrew 58mm Coffee Distributor",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 251774,
+    "name": "Rhino Knockbox Black",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 258364,
+    "name": "Rhinoware Espresso Shot Glass &#8211; 60ml",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 265884,
+    "name": "Flair 58 Puck Screen",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 273775,
+    "name": "KaffeBox Barista Cloth",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 298484,
+    "name": "Pourx Oura Heat Resistant Pad",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 320942,
+    "name": "Flair Brew Scale",
+    "n": 2
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 331462,
+    "name": "RAVN Black Steel Coffee Filter Paper Holder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 334639,
+    "name": "Normcore Espresso Corner Tamping Station V3",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 335010,
+    "name": "Normcore / Magnetic Dosing Funnel V2  58mm Tall Version",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 337123,
+    "name": "RAVN Puck Screen 53.5mm &#8211; 1.7mm &#8211; 150μm",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 340788,
+    "name": "Subminimal Flick WDT Tool",
+    "n": 3
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 345459,
+    "name": "Georgia Ramon Christmas Spice 70% BIO",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 354937,
+    "name": "NextLevel Pulsar Dripper Filter Papers",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 355681,
+    "name": "The Coffee Taster&#8217;s Flavor Wheel Poster -SCA",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 356431,
+    "name": "Timemore Black Mirror 3 Coffee Brew Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 356518,
+    "name": "Normcore &#8211; Silicone Puck Screen Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 357316,
+    "name": "1Zpresso J-Ultra Manual Coffee Grinder",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 364701,
+    "name": "Georgia Ramon Guatemala Milk Chocolate 55%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 364712,
+    "name": "Georgia Ramon Haïti Milk Chocolate 58%",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 370769,
+    "name": "Origami x Hario Glass Coffee Server",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 372210,
+    "name": "Normcore Portafilter Stand",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 379418,
+    "name": "Orea Big Boy Wave Filters",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 387802,
+    "name": "G-IOTA 54mm Coffee Grinder (DF54)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 394945,
+    "name": "Normcore Portafilter Basket Removal Tool",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 399704,
+    "name": "BOOKOO THEMIS Mini Coffee Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 401258,
+    "name": "Fellow Aiden Precision Coffee Maker Batch Brew Filter",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 419811,
+    "name": "Profitec Magnetic Dosing Funnel",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "paafyll",
+    "id": 426057,
+    "name": "Profitec Replacement Water Tank",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 439664,
+    "name": "Timemore C3S Pro Max Manual Coffee Grinder with Foldable Handle",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 441865,
+    "name": "NextLevel Pulsar Mini Filter Paper",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 442251,
+    "name": "Fellow Aiden Single Brew Basket &#8211; Replacement Part",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 446861,
+    "name": "AeroPress Gold Tone Stainless Steel Filter",
+    "n": 2
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 450047,
+    "name": "Georgia Ramon Guatemala 70% Dark &#8211; Fine Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 450049,
+    "name": "Georgia Ramon Panama 72% Dark &#8211; Fine Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 453972,
+    "name": "xBloom Premium Flat-bottom Paper Filters",
+    "n": 5
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 454122,
+    "name": "KaffeBox Coffee Bean Tube / Cellar",
+    "n": 5
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 454734,
+    "name": "BOOKOO Themis Ultra Coffee Scale",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 466864,
+    "name": "1Zpresso Wood Knob Handle &#8211; Replacement Part",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 474314,
+    "name": "Monkaaba, Colombia Decaf &#8211; Quo Coffee",
+    "n": 3
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 474600,
+    "name": "Urnex Grindz Grinder Cleaner 430g",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 476749,
+    "name": "Fellow Espresso WDT Tool",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 476750,
+    "name": "Fellow Magnetic Dosing Funnel (58 mm)",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 476751,
+    "name": "Fellow Espresso Tamping Mat",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 481122,
+    "name": "Karimikui, Kenya Filter &#8211; Morgon Coffee Roasters",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 481124,
+    "name": "Banko Taratu, Ethiopia Filter &#8211; Morgon Coffee Roasters",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 481125,
+    "name": "Kayon Mountain Farm, Ethiopia Filter &#8211; Morgon Coffee Roasters",
+    "n": 2
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 481127,
+    "name": "Montero Family, Costa Rica Espresso &#8211; Morgon Coffee Roasters",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 482971,
+    "name": "Gloria Gummerus Peaberry, Kenya Filter &#8211; Experience Coffee",
+    "n": 2
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 484507,
+    "name": "Volcán Azul SL28, Costa Rica Filter &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 484509,
+    "name": "Las Brisas Bourbon Ají, Colombia Espresso &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 485013,
+    "name": "Volcancito Honey Caturra, Costa Rica Espresso &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 485015,
+    "name": "San Sebastián Castillo, Colombia Filter &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "solgt",
+    "id": 485016,
+    "name": "Muthuaini, Kenya Filter &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "fjernet",
+    "id": 380427,
+    "name": "la Pavoni New Kube Mill",
+    "from": 4495,
+    "url": "https://www.kaffebox.no/product/la-pavoni-new-kube-mill/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/09/la-pavoni-kube-mill-black-front-247x296.jpg"
+  },
+  {
+    "at": "2026-12-30T13:32:17",
+    "kind": "fjernet",
+    "id": 449272,
+    "name": "Pietro Manual Coffee Grinder &#8211; Dusty Pink B-Modal (Bvare)",
+    "from": 3795,
+    "url": "https://www.kaffebox.no/product/pietro-manual-coffee-grinder-dusty-pink-b-modal-bvare/",
+    "img": "https://www.kaffebox.no/wp-content/uploads/2024/02/pietro-manual-coffee-grinder-dusty-pink-copy-247x296.jpg"
   }
 ]
