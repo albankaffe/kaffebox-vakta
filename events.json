@@ -29422,5 +29422,298 @@
     "id": 485016,
     "name": "Muthuaini, Kenya Filter &#8211; POMA Coffee",
     "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "paa_lager",
+    "id": 128684,
+    "name": "Chocolate Mystery Box"
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "utsolgt",
+    "id": 228480,
+    "name": "Oslo Figgjo Kanne med lokk"
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "utsolgt",
+    "id": 380687,
+    "name": "Standout Chocolate Nordic Nature Spruce Shoots 66%"
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "pris",
+    "id": 441852,
+    "name": "NextLevel Pulsar Mini Dripper",
+    "from": 695,
+    "to": 809,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 695,
+    "toRegular": 809
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "pris",
+    "id": 447568,
+    "name": "Flair 49 Pro Manual Espresso Maker",
+    "from": 3995,
+    "to": 4199,
+    "fromMax": null,
+    "toMax": null,
+    "fromRegular": 3995,
+    "toRegular": 4199
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "utsolgt",
+    "id": 482972,
+    "name": "Wahyu Setiono, Indonesia Filter &#8211; Experience Coffee"
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 83763,
+    "name": "Chemex Bonded Filters FS-100, Pre-Folded Squares (6 to 10 Cup)",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "paafyll",
+    "id": 128684,
+    "name": "Chocolate Mystery Box",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 179138,
+    "name": "Aeropress Coffee Maker &#8211; Original",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 203469,
+    "name": "1Zpresso Q Coffee Grinder",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 203626,
+    "name": "Kinu M47 Classic",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 228480,
+    "name": "Oslo Figgjo Kanne med lokk",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 234194,
+    "name": "Fjåk Reindeer Moss &amp; Lingonberry",
+    "n": 2
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 267738,
+    "name": "Profitec Tamper Mat",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 298642,
+    "name": "Fjåk Sjokolade &#8211; 70% dark Madagascar Åkesson’s Estate Specialty Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 305028,
+    "name": "Fjåk Sjokolade &#8211; 70% Dark Orange Drinking chocolate",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 314107,
+    "name": "Standout Chocolate Madagascar Sambirano 70%",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 334652,
+    "name": "Normcore WDT Distribution Tool V3 with Stand",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 337123,
+    "name": "RAVN Puck Screen 53.5mm &#8211; 1.7mm &#8211; 150μm",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 339004,
+    "name": "Fjåk 85 % Dark Thailand craft chocolate bar",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 339014,
+    "name": "Fjåk 70 % Dark Espresso Craft Chocolate Bar",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 340788,
+    "name": "Subminimal Flick WDT Tool",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 346563,
+    "name": "The Physics of Filter Coffee &#8211; Jonathan Gagné",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 380687,
+    "name": "Standout Chocolate Nordic Nature Spruce Shoots 66%",
+    "n": 3
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 387802,
+    "name": "G-IOTA 54mm Coffee Grinder (DF54)",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 393172,
+    "name": "Wacaco Exagram Pro Coffee Weighing Station",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 401256,
+    "name": "Fellow Aiden Precision Coffee Maker Brew Filter",
+    "n": 2
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 401258,
+    "name": "Fellow Aiden Precision Coffee Maker Batch Brew Filter",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 427160,
+    "name": "Eureka Mignon Zero 55S",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 439657,
+    "name": "Timemore C5S Pro Manual Coffee Grinder with Foldable Handle",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 441865,
+    "name": "NextLevel Pulsar Mini Filter Paper",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 457409,
+    "name": "Fjåk Tanzania Cinnamon Fermented Dark Chocolate (70%)",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 467410,
+    "name": "Fjåk 85% Single Origin Dark Thailand Drinking Chocolate",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 476745,
+    "name": "Urnex Cafiza E31 Espresso Machine Cleaning Tablets 100 x 2g",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 478779,
+    "name": "Odo Shakiso, Ethiopia Espresso &#8211; Quo Coffee",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 482969,
+    "name": "Chelbesa, Ethiopia Omni &#8211; Experience Coffee",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 482972,
+    "name": "Wahyu Setiono, Indonesia Filter &#8211; Experience Coffee",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 484507,
+    "name": "Volcán Azul SL28, Costa Rica Filter &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 484509,
+    "name": "Las Brisas Bourbon Ají, Colombia Espresso &#8211; POMA Coffee",
+    "n": 3
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 485013,
+    "name": "Volcancito Honey Caturra, Costa Rica Espresso &#8211; POMA Coffee",
+    "n": 1
+  },
+  {
+    "at": "2027-01-02T12:56:55",
+    "kind": "solgt",
+    "id": 485015,
+    "name": "San Sebastián Castillo, Colombia Filter &#8211; POMA Coffee",
+    "n": 2
   }
 ]
